@@ -158,3 +158,4 @@
 {"id":"g-20261116-224833","at":"2026-11-16T22:48:33Z","by":"claude","kind":"docs","summary":"a reflection: what the one language showed","touches":"reflections:2026-11-16-what-the-one-language-showed"}
 {"id":"g-20261117-100008","at":"2026-11-17T10:00:08Z","by":"ideal-agent","kind":"feat","summary":"gather grenudi/ideal-agent: how agents work, beside lab-agent"}
 {"id":"g-20261117-102046","at":"2026-11-17T10:20:46Z","by":"ideal-agent","kind":"fix","summary":"links to the practices point to ideal-agent, where they are kept"}
+{"id":"g-20261209-134341","at":"2026-12-09T13:43:41Z","by":"b-ia-zbe--builder--ideal-agent--zero-bsd-everywhere.b396d9","kind":"chore","summary":"licence is 0BSD, said once in a root LICENSE (practice licence-said-once)"}
